@@ -10,17 +10,6 @@ Publicly available privacy settings, tools, and practical tips — organized int
 <img src="https://img.shields.io/badge/Platforms-Android%20%E2%80%A2%20iPhone%2FiPad%20%E2%80%A2%20Windows%20%E2%80%A2%20macOS-6f42c1?style=for-the-badge" alt="Platforms" />
 </p>
 
-<p>
-<a href="./safe-internet-experience-guide.html">
-<img src="https://img.shields.io/badge/%E2%96%B6%20Open%20Live%20Guide-1a7f37?style=for-the-badge" alt="Open Live Guide" />
-</a>
-<a href="./safe-internet-experience-guide.html">
-<img src="https://img.shields.io/badge/%E2%AC%87%20Download%20HTML-0969da?style=for-the-badge" alt="Download HTML" />
-</a>
-<a href="../../issues">
-<img src="https://img.shields.io/badge/%F0%9F%92%AC%20Report%20an%20Issue-57606a?style=for-the-badge" alt="Report an Issue" />
-</a>
-</p>
 
 </div>
 
