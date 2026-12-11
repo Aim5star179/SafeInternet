@@ -2,85 +2,118 @@
 
 🛡️ Safe Internet Experience Guide
 
-Publicly available privacy settings, tools, and step-by-step checklists — organized into one calm, offline page built for elders, parents, beginners, and everyday families.
+Publicly available privacy settings, tools, and step-by-step checklists — organized into one calm, offline page for elders, parents, and everyday families.
 
 <p>
 <img src="https://img.shields.io/badge/Format-Single%20Offline%20HTML-0969da?style=for-the-badge" alt="Single Offline HTML" />
 <img src="https://img.shields.io/badge/Setup-4--Layer%20Guided%20Flow-1f883d?style=for-the-badge" alt="4-Layer Guided Flow" />
 <img src="https://img.shields.io/badge/Languages-English%20%7C%20%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%80%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%AB%80-0f766e?style=for-the-badge" alt="Languages" />
 <img src="https://img.shields.io/badge/Platforms-Android%20%E2%80%A2%20iPhone%2FiPad%20%E2%80%A2%20Windows%20%E2%80%A2%20macOS-6f42c1?style=for-the-badge" alt="Platforms" />
+<img src="https://img.shields.io/badge/Privacy-100%25%20Local%20%E2%80%A2%20Zero%20Tracking-334155?style=for-the-badge" alt="100% Local Zero Tracking" />
+</p>
+
+<p>
+<a href="#-why-this-exists">Why This Exists</a> •
+<a href="#-4-layer-setup-at-a-glance">4-Layer Setup</a> •
+<a href="#-layer-1-dns-options-live-verified">DNS Choices</a> •
+<a href="#-whats-inside">What's Inside</a> •
+<a href="#-quick-start">Quick Start</a> •
+<a href="#-credits--acknowledgments">Credits</a>
 </p>
 
 </div>
 
 🌟 Why This Exists
 
-Most helpful internet-safety settings already exist for free — built right into phones, browsers, and trusted public tools — yet they are scattered across technical articles full of confusing jargon and intimidating warnings.
+Most helpful internet-safety settings already exist for free — built right into phones, browsers, and trusted public tools — yet they are scattered across technical articles full of jargon and intimidating warnings.
 
-Safe Internet Experience Guide brings publicly available settings, visual walkthroughs, and ready-to-use setup files together into one self-contained offline page. It is designed specifically so elders, parents, kids, and non-technical users can follow along calmly on the first try without feeling rushed, overwhelmed, or worried about breaking their phone.
+Safe Internet Experience Guide brings publicly available settings, visual walkthroughs, and ready-to-use setup files together into one self-contained offline page so elders, parents, kids, and everyday users can start a calmer, safer internet journey on the first try — with zero overwhelm.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4>👨‍👩‍👧‍👦 Built for Elders & Families</h4>
+Calm plain language with zero scare-words, comfortable text scaling (<code>A-</code> / <code>A+</code> up to <code>130%</code>), reduced-motion support, and clean <strong>print-friendly checklists</strong> in English, ગુજરાતી, and हिन्दी.
+</td>
+<td width="33%" valign="top">
+<h4>🔐 Your Passwords Stay Safe</h4>
+No forced browser switch. Layer 1 protects apps and browsers across your entire device in 2 minutes without touching a single saved login or password.
+</td>
+<td width="33%" valign="top">
+<h4>📦 One File, 100% Offline</h4>
+Everything — translations, screenshots, crisp vector QR codes, Apple DNS profiles, and extension packs — lives inside one ~2 MB HTML file with built-in SHA-256 verification.
+</td>
+</tr>
+</table>
 
 [!NOTE]
-What to Expect: This guide does not install a custom app, and no setup can block every ad, tracker, or scam online. Results vary by device, network, and website. Every layer is completely optional — you can stop after Layer 1 (2 minutes) or add more layers only when you feel comfortable.
-
-🎯 Who It's For & Everyday Benefits
-
-👨‍👩‍👧‍👦 Built for Elders & Non-Technical Families: Calm, plain-language steps with zero scare-words, comfortable text scaling (A- / A+ from 100% to 130%), reduced-motion support, and a clean print-friendly view so you can print checklists on paper for parents or grandparents.
-
-⚡ Smart Defaults, Zero Overwhelm: Answer 5 quick questions — or skip straight to the guide — and see only the steps that match your device. Recommended DNS settings work out of the box, with optional customization tucked neatly behind a single button.
-
-🔐 Your Saved Passwords Stay Untouched: If you rely on saved logins in your current browser, Layer 1 works across your entire device without switching browsers or moving a single password.
-
-⚖️ Honest, Live-Verified DNS Choices: Clearly separates everyday ad/scam blocking (Control D p2 — YouTube Normal), balanced 18+ family filtering (AdGuard Family — YouTube Moderate, keeping regular news & tech videos visible), and strict kids filtering (Control D Family — YouTube Strict).
-
-📦 One File, 100% Offline & Shareable: Everything — translations, screenshots, crisp vector QR codes, and configuration files — lives inside a single ~2 MB HTML file you can open locally or share with family.
+What to Expect: This guide does not install a custom app, and no setup can block every ad, tracker, or scam online. Results vary by device, network, and website. Every layer is completely optional — stop after Layer 1 or expand further only when you feel comfortable.
 
 📶 4-Layer Setup at a Glance
 
-Each layer builds gently on the one before it, and you stay in full control of how far you go:
+Each layer builds gently on the one before it, and you stay in complete control of how far you go:
 
 Layer
 
 What You Set Up
 
-Typical Time
+Time
 
 Best For
 
-Layer 1
+🛡️ Layer 1
+
+
+
+Whole-Device Shield
 
 Encrypted public DNS (Control D p2, AdGuard Family, Control D Family, or Control D p1)
 
 ~2 min
 
-Quick device-wide protection across apps and browsers without switching browsers
+Instant device-wide protection across apps and browsers without switching browsers
 
-Layer 2
+🧭 Layer 2
+
+
+
+Cleaner Browser
 
 Privacy-focused browser (Brave, Firefox, Safari, Quetta, Chrome, or Edge)
 
 ~5 min
 
-Cleaner everyday browsing with built-in shields and minimal upkeep
+Calmer everyday browsing with built-in shields and minimal upkeep
 
-Layer 3
+🧩 Layer 3
 
-Browser ad & clutter blockers (uBlock Origin Lite — MV3)
 
-~10–15 min
+
+Smart Add-Ons
+
+uBlock Origin Lite (MV3) + optional userscript helpers
+
+10–15 min
 
 Automatic page cleanup on Chrome, Edge, Brave Desktop, and Safari (iPhone/iPad/Mac)
 
-Layer 4
+⚡ Layer 4
 
-Maximum browser control (Full uBlock Origin MV2 + Ultimate Web Master userscript)
 
-~10–15 min
 
-Deep custom filters and full video/theme/reading controls on Firefox, Zen, LibreWolf, or Quetta (Android)
+Maximum Control
 
-🛡️ Layer 1 DNS Options (Live-Verified Order)
+Full uBlock Origin (MV2) + Ultimate Web Master userscript
 
-Option
+10–15 min
+
+Deep custom filters, element picker, and full video/theme/reading controls on Firefox, Zen, LibreWolf, or Quetta (Android)
+
+🛡️ Layer 1 DNS Options (Live-Verified)
+
+Not all family DNS filters behave the same way on YouTube. The guide clearly separates everyday protection, balanced family filtering, and strict kids filtering:
+
+Rank & Provider
 
 Best For
 
@@ -92,82 +125,96 @@ YouTube Experience
 
 Everyday adults & elders
 
-Allowed (focuses on ads, trackers & scams)
+⚪ Allowed (blocks ads, trackers & scams)
 
-Normal (100% of videos & comments visible)
+🟢 Normal — 100% of videos & comments visible
 
 2. AdGuard Family
 
-Balanced families & elders wanting 18+ filtering
+Balanced families & elders
 
-Blocked + Google SafeSearch
+🟢 Blocked + SafeSearch
 
-Moderate (keeps regular news & tech channels visible)
+🟡 Moderate — regular news & tech channels stay visible
 
 3. Control D Family (p4)
 
-Young kids' devices needing strictest filtering
+Young kids' devices
 
-Blocked + Google SafeSearch
+🟢 Blocked + SafeSearch
 
-Strict (hides 40–90% of regular commentary/tech videos & comments)
+🔴 Strict — hides 40–90% of regular commentary/tech videos & comments
 
 4. Control D Malware (p1)
 
 Basic scam & malware shield only
 
-Allowed (regular ads stay visible)
+⚪ Allowed (regular ads stay visible)
 
-Normal (100% visible)
+🟢 Normal — 100% visible
 
-🧩 Features & Accessibility Built In
+🧩 What's Inside
 
-🧭 Calm, Guided Setup Flow
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4>🧭 Calm, Guided Setup</h4>
+<ul>
+<li><strong>Manual 5-Step Picker:</strong> Pick Device, Comfort Level, Content Preference, Password Check, and Browser — the page never guesses or inspects your device.</li>
+<li><strong>Skip Anytime:</strong> Jump straight to all 4 layers in one tap.</li>
+<li><strong>One-Time Comfort Check:</strong> Confirms password safety once in the wizard, plus a calm passive banner on the main page.</li>
+<li><strong>Smart DNS Defaults:</strong> Shows your matched DNS immediately, with optional <em>Customize DNS</em> on demand.</li>
+</ul>
+</td>
+<td width="33%" valign="top">
+<h4>✨ Accessibility & Helpers</h4>
+<ul>
+<li><strong>3 Full Languages:</strong> Instant switching across <strong>English</strong>, <strong>ગુજરાતી</strong>, and <strong>हिन्दी</strong> while keeping real on-screen English menu names visible.</li>
+<li><strong>Text Size (<code>A-</code> / <code>A+</code>):</strong> Comfortable <code>100% / 115% / 130%</code> steps saved automatically.</li>
+<li><strong>Print & Reduced Motion:</strong> Clean <code>@media print</code> paper checklists and <code>prefers-reduced-motion</code> support.</li>
+<li><strong>Safe Progress Tracking:</strong> Interactive checklists, Light/Dark mode, and confirmation before <em>Start Over</em>.</li>
+</ul>
+</td>
+<td width="33%" valign="top">
+<h4>📥 Bundled Offline Kit</h4>
+<ul>
+<li><strong>Crisp Vector QR Codes:</strong> Scan from another phone to open official app stores in seconds.</li>
+<li><strong>Visual Screenshots:</strong> Built-in reference images show real menus before you tap.</li>
+<li><strong>Ready-to-Use Files:</strong> Offline Apple DNS profiles, uBO / uBO Lite configs, and Ultimate Web Master + Tampermonkey restore files.</li>
+<li><strong>SHA-256 Tamper Guard:</strong> Alerts automatically if any bundled file inside the page is altered.</li>
+</ul>
+</td>
+</tr>
+</table>
 
-Manual 5-Step Picker: Choose your Device (Android, iPhone / iPad, Windows, macOS), Comfort Level, Content Preference, Saved Passwords Check, and Browser yourself — the page never inspects or guesses your device.
+<details>
+<summary><strong>💡 Built for Elderly & Non-Geek Clarity — See the UX principles behind this guide</strong></summary>
+<br />
 
-Skip Anytime: Jump straight to all 4 layers whenever you prefer.
+Zero scare-words or dev jargon in primary instructions — calm, outcome-first phrasing throughout.
 
-One-Time Comfort Check: Gently confirms your comfort with saved passwords once during the guided setup, paired with a calm one-line reassurance banner on the main page (never asking twice).
+No duplicate confirmation gates — asks once, then reassures passively without blocking the page.
 
-Smart DNS Defaults: Starts with a clear recommended DNS match and hides extra DNS quiz options until you tap Customize DNS.
+Plain-language DNS benchmark legends — explains TIF and 13-Cat clearly inside the Compare popup instead of showing raw numbers without context.
 
-✨ Elderly-Friendly & Everyday Helpers
+Consistent 4-Layer naming and honest time estimates across every screen, card, and language.
 
-3 Complete Languages: Switch seamlessly between English, ગુજરાતી, and हिन्दी with 100% translation parity across steps, buttons, tooltips, and popups — while keeping real on-screen English menu names (like Private DNS or Extensions) visible so settings are easy to spot.
-
-In-App Text Size Control (A- / A+): Comfortable 100% / 115% / 130% steps remembered automatically in your browser.
-
-Print-Friendly & Reduced Motion: Clean @media print paper checklist layout plus @media (prefers-reduced-motion: reduce) support.
-
-Interactive Checklists & Safe Start-Over: Tick off each step with a live progress bar, plus a confirmation prompt before Start Over so progress is never wiped by accident.
-
-Light & Dark Mode: Adapts smoothly for comfortable reading day or night.
-
-📥 Bundled Offline Convenience
-
-Crisp Vector QR Codes: Scan from another phone to open official app store links in seconds.
-
-Visual Walkthrough Screenshots: Built-in reference images show what menus look like before you tap.
-
-Ready-to-Use Offline Files: Offline-generated Apple DNS profiles, uBlock Origin / Lite configs, and the bundled Ultimate Web Master userscript + Tampermonkey restore file.
-
-Built-In SHA-256 Integrity Check: Alerts you automatically if any bundled setup file inside the page has been altered.
+</details>
 
 🚀 Quick Start
 
-Download and open Safe_Internet_Experience_Guide_final.html in any modern browser.
+Download & open Safe_Internet_Experience_Guide_final.html in any modern browser.
 
-Pick your preferred language (English, ગુજરાતી, or हिन्दी) and comfortable text size (A- / A+).
+Choose your language (English, ગુજરાતી, or हिन्दी) and comfortable text size (A- / A+).
 
 Follow the 5 quick questions — or skip straight to all 4 layers — and check off each step as you go.
 
 [!TIP]
-Reading the guide, comparing options, printing checklists, and downloading bundled setup files all work 100% offline. You only need an internet connection when installing browsers or extensions from official app stores. (Phone and OS makers occasionally rename settings menus after system updates.)
+Viewing the guide, comparing DNS & browsers, printing paper checklists, and downloading bundled setup files all work 100% offline. You only need an internet connection when installing browsers or extensions from official app stores. (Phone and OS makers occasionally rename settings menus after system updates.)
 
 🙏 Credits & Acknowledgments
 
-This guide curates and organizes publicly available settings and walkthroughs — full credit belongs to the makers, teams, and open communities behind the tools and services referenced:
+This guide simply curates and organizes publicly available settings and walkthroughs — full credit belongs to the makers, teams, and open communities behind the tools and services referenced:
 
 Category
 
@@ -185,9 +232,13 @@ Brave · Mozilla Firefox · Apple Safari · Quetta Browser · Google Chrome · M
 
 uBlock Origin Lite (Raymond Hill & filter-list maintainers)
 
-🛠️ Layer 4 Community Projects
+⚡ Layer 4 Community Projects
 
 Full uBlock Origin · Tampermonkey · Violentmonkey · Userscripts for Safari (Justin Wasack) · DarkReader · SponsorBlock (Ajay Ramachandran & contributors)
 
 [!NOTE]
 All product names, trademarks, logos, and tools belong to their respective owners and creators. Spotted an outdated menu step, broken link, or translation that can be clearer? Feel free to open an issue or pull request.
+
+<div align="center">
+<sub>Made to help families, parents, and elders enjoy a calmer, safer internet — one simple step at a time.</sub>
+</div>
