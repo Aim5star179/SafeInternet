@@ -2,77 +2,113 @@
 
 🛡️ Safe Internet Experience Guide
 
-Publicly available privacy settings, tools, and practical checklists — organized into one calm, offline page for elders, parents, and everyday families.
+One self-contained offline HTML guide that turns built-in phone, browser, and DNS privacy settings into a 2-minute family checklist.
 
 <p>
-<img src="https://img.shields.io/badge/Format-Single%20Offline%20HTML-0969da?style=for-the-badge" alt="Single Offline HTML" />
-<img src="https://img.shields.io/badge/Setup-3--Level%20Guided%20Flow-1f883d?style=for-the-badge" alt="3-Level Guided Flow" />
-<img src="https://img.shields.io/badge/Languages-%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%80%20%7C%20English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%AB%80-0f766e?style=for-the-badge" alt="Languages" />
-<img src="https://img.shields.io/badge/Platforms-Android%20%E2%80%A2%20iPhone%2FiPad%20%E2%80%A2%20Windows%20%E2%80%A2%20macOS-6f42c1?style=for-the-badge" alt="Platforms" />
+<a href="#-3-level-architecture"><img src="https://img.shields.io/badge/Setup-3--Level%20Safety%20Flow-1f883d?style=for-the-badge" alt="3-Level Safety Flow" /></a>
+<a href="#-quick-start"><img src="https://img.shields.io/badge/Format-Single%20Offline%20HTML%20(~1.9%20MB)-0969da?style=for-the-badge" alt="Single Offline HTML" /></a>
+<a href="#-languages--accessibility"><img src="https://img.shields.io/badge/Languages-%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%80%20%7C%20English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%AB%80-0f766e?style=for-the-badge" alt="Languages" /></a>
+<a href="#-quick-start"><img src="https://img.shields.io/badge/Platforms-Android%20%E2%80%A2%20iOS%20%E2%80%A2%20macOS%20%E2%80%A2%20Windows-6f42c1?style=for-the-badge" alt="Platforms" /></a>
+</p>
+
+<p>
+<a href="#-quick-start">Quick Start</a> •
+<a href="#-3-level-architecture">3-Level Architecture</a> •
+<a href="#-level-1-dns-options">DNS Options</a> •
+<a href="#-whats-inside-the-offline-bundle">Offline Bundle</a> •
+<a href="#-credits">Credits</a>
 </p>
 
 </div>
 
-🌟 Why This Exists
+✨ Overview
 
-Most helpful internet-safety settings already exist for free — built right into phones, browsers, and trusted public tools — but they are scattered across dozens of technical articles full of jargon and intimidating warnings.
+The most effective internet-safety controls are already free and built into modern phones, computers, and public DNS resolvers—yet most families never enable them because instructions are scattered across technical blogs and intimidating menus.
 
-Safe Internet Experience Guide brings publicly available information and step-by-step setup instructions together into one self-contained offline page so elders, parents, children, and everyday families can start a calmer, safer internet journey with minimal effort.
+Safe Internet Experience Guide consolidates those settings into a single Cupertino Editorial offline web page designed specifically for elders, parents, children, and everyday households:
+
+Zero external dependencies: Opens and runs 100% offline with embedded Apple .mobileconfig profiles, screenshots, vector QR codes, and extension configs.
+
+Designed around human safety, not tech overload: Most families finish in 2 minutes at Level 1 (DNS) and stop at a clear green reassurance card—without changing browsers, breaking banking apps, or touching saved passwords.
+
+Deliberate friction for advanced tools: Optional browser switches (Level 2) and extensions/userscripts (Level 3) sit behind human-centered confirmation gates so elders never accidentally lock themselves out of logins or break websites.
 
 [!NOTE]
-What to Expect: This guide does not install a custom app, and no setup can block every ad, tracker, or scam online. Results vary by device, network, and website. Every level is completely optional — most elders and families can stop safely right after Level 1 (~2 minutes) without changing their browser or saved passwords.
+Honest Expectations: This guide does not install a custom app, and no filter blocks 100% of ads, trackers, or scams. Results vary by device, network, and site. Every level is optional and reversible in seconds.
 
-🎯 Everyday Benefits & Use Cases
-
-👨‍👩‍👧‍👦 Built for elders and families first: Opens with a calm Welcome Tour & 3-Language Picker (ગુજરાતી by default, with English and हिन्दी one tap away) and comfortable text scaling (A− / A+ from 88% to 128%).
-
-⚡ One unified Level 1 setup card: Choose protection by Person (4 one-tap household cards) or by Need (2 simple 3-option selectors), then follow your device's numbered checklist right below — ticking off each checkbox as you go.
-
-🔐 No forced browser switch: If you rely on saved passwords or banking logins in your current browser, Level 1 protects your whole device without moving a single login.
-
-🛑 Deliberate safety checkpoints: A calm green "Safe to Stop Here" reassurance card marks the natural stopping point after Level 1, while optional Level 2 (Brave Browser) and Level 3 (Expert Extensions & Userscripts) stay tucked behind human-centered confirmation gates.
-
-📦 Shareable anywhere, works offline: One self-contained ~1.9 MB HTML file with zero external dependencies — open it locally or share it with family even without an active internet connection.
-
-⚖️ Calm, live-verified choices: Expandable inline DNS comparison and benchmark tables (Compare, TIF, and 13-Cat tabs) explain real trade-offs in plain language before you change anything.
-
-📶 3-Level Setup at a Glance
+📶 3-Level Architecture
 
 Level
 
-What You Set Up
+Scope
 
 Time
 
-Best For
+Protection & Trade-Off
 
-Level 1 (Essential for Everyone)
+Access Gate
 
-Encrypted public DNS (Control D p2, AdGuard Family, Control D Family, or Control D p1)
+Level 1
+
+
+
+(Essential for All)
+
+Encrypted Public DNS
+
+
+
+Control D p2 · AdGuard Family · Control D Family · Control D p1
 
 ~2 min
 
-Quick, safe setup across apps and browsers without switching browsers or touching passwords
+System-wide protection across apps & browsers. Zero password or banking disruption.
 
-Level 2 (Optional · Safety Check)
+Open immediately (recommended stop point for elders)
 
-Brave Browser only across Android, iPhone/iPad, Mac, and Windows (built-in Shields, zero extensions)
+Level 2
+
+
+
+(Optional)
+
+Brave Browser only
+
+
+
+Android · iPhone / iPad · Mac · Windows
 
 ~5 min
 
-Cleaner everyday YouTube and web browsing for users comfortable managing logins in a separate browser
+Built-in Shields for cleaner YouTube & web browsing with zero extensions to maintain.
 
-Level 3 (Merged Expert Vault)
+"Who is this device for?" safety check + login acknowledgement
 
-Extensions & Userscripts — uBlock Origin Lite (MV3) or Full uBlock Origin (MV2) + bundled Ultimate Web Master (v1.11603) via Tampermonkey / Userscripts
+Level 3
+
+
+
+(Expert Vault)
+
+Extensions & Userscripts
+
+
+
+uBlock Origin (MV2) · uBO Lite (MV3) · Ultimate Web Master v1.11603
 
 ~10–15 min
 
-Experienced users who can troubleshoot custom filters on Safari, Chrome, Edge, Brave Desktop, Firefox, Zen, LibreWolf, Quetta, or Orion
+Maximum filter control across Safari, Chrome, Edge, Brave, Firefox, Zen, LibreWolf, Quetta, and Orion.
 
-🛡️ Level 1 DNS Options (Live-Verified Order)
+Strict 2nd Vault: 3 risk checkboxes + typing YES / હા / हाँ
 
-Option
+🛡️ Level 1 DNS Options
+
+Choose inside the unified Level 1 card using either Choose by Person (4 household presets) or Choose by Need (2 synced 3-option selectors):
+
+#
+
+DNS Profile
 
 Best For
 
@@ -80,7 +116,9 @@ Adult & Inappropriate Sites
 
 YouTube Experience
 
-1. Control D Standard (p2) (Default)
+1
+
+Control D Standard (p2) (Default)
 
 Everyday adults
 
@@ -88,7 +126,9 @@ Allowed (blocks ads, trackers & scams)
 
 🟢 Normal — 100% of videos & comments visible
 
-2. AdGuard Family
+2
+
+AdGuard Family
 
 Family & elders (Balanced)
 
@@ -96,88 +136,83 @@ Blocked + Google SafeSearch
 
 🟡 Balanced (Moderate) — regular news & tech channels stay visible
 
-3. Control D Family (family)
+3
+
+Control D Family (family)
 
 For children (Child-Safe)
 
 Blocked + Google SafeSearch
 
-🔵 Child-Safe YouTube Mode — hides 40–90% of regular commentary/tech videos & comments
+🔵 Child-Safe Mode — hides 40–90% of regular commentary & tech videos
 
-4. Control D Malware (p1)
+4
 
-Scam & malware protection only
+Control D Malware (p1)
+
+Scam & malware shield only
 
 Allowed (regular ads stay visible)
 
 🟢 Normal — 100% visible
 
-🧩 Features & Functions Included
+Each profile includes an inline expandable DNS Comparison & Live Benchmarks panel (Compare, TIF, and 13-Cat tabs) so you can inspect real latency and block rates before applying any setting.
 
-🧭 Calm, Guided Setup Flow
+🌍 Languages & Accessibility
 
-Startup Welcome Tour & 3-Language Picker: Appears automatically on first load, refresh, and reset with ગુજરાતી pre-selected by default, letting anyone switch live between ગુજરાતી, English, and हिन्दी before starting (and reopenable anytime from the top bar).
+Startup Welcome Tour & 3-Language Picker: Opens automatically on first load, refresh, and reset with ગુજરાતી pre-selected by default, allowing instant 1-tap switching to English or हिन्दी (reopenable anytime from the top bar).
 
-Two Permanent DNS Selection Modes: Switch seamlessly between Choose by Person (4 one-tap household cards) and Choose by Need (2 clean 3-option questions) inside the top Level 1 card.
+Natural, Audited Translations: All three languages use warm, everyday family phrasing—never stiff literal translations or confusing jargon—while keeping exact English OS/browser menu names (Private DNS, VPN & Device Management, System Settings) visible so menus match what is on screen.
 
-Checkable Device Steps & Inline Copy Chips: Covers Android, iPhone / iPad, Mac, Windows, and Browsers (Chrome/Firefox) with a visible checkbox next to every step, a live progress counter (0 / 5), a quick Copy/Install bar, and dedicated inline Primary IPv4, Alternate IPv4, and DoH Address copy buttons right under the Windows and Browser steps.
+Checkable Device Steps + Inline Copy Chips: Dedicated tabs for Android, iPhone / iPad, Mac, Windows, and Browsers (Chrome/Firefox) with a checkbox and live progress counter (0 / 5) on every step, plus inline Primary IPv4, Alternate IPv4, and DoH Address copy buttons directly beneath the Windows and Browser steps.
 
-Human-Centered Safety Gates:
+Readable & Reversible: Smooth rem-based text scaling (A− / A+, 88%–128%) with localized accessibility labels and a 1-click Reset (↺) button that restores Gujarati, clears checkboxes, and re-locks Levels 2–3.
 
-Level 2 Checkpoint: Asks "Who is this device for?" — gently guiding elders back to Level 1 while requiring conscious confirmation before unlocking Brave-only setup.
+📦 What's Inside the Offline Bundle
 
-Level 3 Expert Vault: Requires checking 3 risk confirmations and typing YES / હા / हाँ before revealing extension and userscript downloads.
+<details>
+<summary><strong>Inspect embedded files, QR codes, and SHA-256 verification details</strong></summary>
 
-✨ Elder-Friendly Helpers & Accessibility
+Apple DNS Configuration Profiles (.mobileconfig): Generated offline from embedded base64 (ControlD-Everyday-p2.mobileconfig, ControlD-Family.mobileconfig, AdGuard-Family.mobileconfig) — no unzipping required.
 
-3 Natural, Meaningful Languages: Audited across ગુજરાતી, English, and हिन्दी for warm, natural everyday phrasing (no harsh labels or confusing jargon), while keeping exact on-screen English OS/browser menu names (like Private DNS or VPN & Device Management) visible so buttons are easy to find.
+Extension & Userscript Configs: Direct single-file downloads for my-ublock-backup.txt (uBlock Origin MV2), my-ubol-settings.json (uBlock Origin Lite MV3), ultimate-web-master.user.js (v1.11603), and uwm-tampermonkey-restore-v1.11603.json.
 
-In-App Text Size Control (A− / A+): Smooth rem-based typography scaling (88%–128%) with localized accessibility labels and dynamic page titles.
+Visual Guidance: Embedded phone/browser reference screenshots with localized captions + crisp inline vector QR codes (Quetta Play, Quetta APK, Tampermonkey Chrome, Tampermonkey Firefox, Userscripts iOS).
 
-Inline DNS Comparison & Live Benchmarks: Expandable side-by-side comparison table plus TIF and 13-Cat benchmark tabs with plain-language legends.
+SHA-256 Anti-Tamper Check: Automatically verifies CANONICAL_BUNDLE_STR against the expected SHA-256 digest on page load and halts with a localized warning if any bundled asset has been modified.
 
-1-Click Safe Reset (↺): Instantly restores the Gujarati default, reopens the Welcome Tour, clears step checkboxes, and re-locks Levels 2 and 3.
-
-📥 Bundled Offline Convenience
-
-Crisp Vector QR Codes: Open official app store and extension links on another phone in seconds across both Level 2 and Level 3 mobile guides.
-
-Visual Reference Screenshots: Embedded phone and browser menu screenshots with localized captions.
-
-Direct Single-File Downloads (No Unzipping Needed): Offline-generated Apple DNS profiles (.mobileconfig), uBlock Origin (my-ublock-backup.txt), uBlock Origin Lite (my-ubol-settings.json), and the bundled Ultimate Web Master (v1.11603) userscript + Tampermonkey restore (uwm-tampermonkey-restore-v1.11603.json) — ready to import directly without .zip extraction.
-
-Built-In SHA-256 Integrity Check: Verifies the embedded setup bundle automatically on load and alerts immediately if any bundled file inside the page has been altered.
+</details>
 
 🚀 Quick Start
 
-Download or open 3_cupertino_editorial.html in any modern browser (use Safari on iPhone/iPad if installing an Apple DNS profile).
+Download and open index.html in any modern browser (on iPhone/iPad, open in Safari to install .mobileconfig DNS profiles).
 
-On the Welcome Tour, keep ગુજરાતી or switch to English / हिन्दी, and adjust text size (A− / A+) if helpful.
+On the Welcome Tour, keep ગુજરાતી or pick English / हिन्दी, then tap Get Started.
 
-Pick who the device is for, choose your device tab, and check off each Level 1 step as you go — then stop safely at the green shield card, or unlock Levels 2–3 only if you want advanced browser tools.
+Pick who the device is for, choose your device tab, and check off each Level 1 step — then stop safely at the green shield card, or unlock Levels 2–3 only if needed.
 
 [!TIP]
-Viewing the guide, switching languages, comparing DNS benchmarks, and downloading bundled .mobileconfig or extension config files all work 100% offline. You only need an internet connection when installing browsers or extensions from official app stores. (Phone and OS makers occasionally rename settings menus after system updates.)
+Reading the guide, switching languages, comparing DNS benchmarks, and downloading bundled .mobileconfig or extension files all work 100% offline. An internet connection is only needed when installing browsers or extensions from official app stores.
 
-🙏 Credits & Acknowledgments
+🙏 Credits
 
-This guide simply curates and organizes publicly available settings and walkthroughs — full credit belongs to the makers, teams, and open communities behind the tools and services referenced:
+This project curates publicly available settings and walkthroughs. Full credit belongs to the teams and open communities behind each tool:
 
 Category
 
-Makers & Projects
+Projects & Maintainers
 
-🌐 Public DNS Services
+🌐 Public DNS
 
 Control D · AdGuard DNS
 
 🧭 Browsers
 
-Brave · Mozilla Firefox · Apple Safari · Quetta Browser · Google Chrome · Microsoft Edge · Zen · LibreWolf · Orion
+Brave · Mozilla Firefox · Apple Safari · Quetta · Google Chrome · Microsoft Edge · Zen · LibreWolf · Orion
 
-🧩 Level 3 Extensions & Userscripts
+🧩 Extensions & Userscripts
 
-uBlock Origin & uBlock Origin Lite (Raymond Hill & filter-list maintainers) · Tampermonkey · Userscripts for Safari (Justin Wasack) · DarkReader · SponsorBlock (Ajay Ramachandran & contributors)
+uBlock Origin & uBO Lite (Raymond Hill & filter-list maintainers) · Tampermonkey · Userscripts for Safari (Justin Wasack) · DarkReader · SponsorBlock (Ajay Ramachandran & contributors)
 
 [!NOTE]
-All product names, trademarks, logos, and tools belong to their respective owners and creators. Spotted an outdated menu step, broken link, or translation that can be clearer? Feel free to open an issue or pull request.
+All product names, trademarks, and logos belong to their respective owners. Spotted an outdated OS menu path, broken link, or phrasing that can be clearer? Open an issue or pull request.
